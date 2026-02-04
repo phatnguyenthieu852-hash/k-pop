@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>K-POP Company</title>
+<style>
+   body {
+     margin: 0;
+     font-family: Arial, sans-serif;
+     background: #f5f3ef;
+     color: #3b3b3b;
+   }
+   header {
+     background: #5f6f52;
+     color: #fff;
+     padding: 20px;
+     text-align: center;
+   }
+   nav {
+     background: #a9b388;
+     padding: 10px;
+     text-align: center;
+   }
+   nav a {
+     margin: 0 15px;
+     text-decoration: none;
+     color: #2f3e2e;
+     font-weight: bold;
+   }
+   section {
+     padding: 30px;
+   }
+   .card {
+     background: #fff;
+     border-radius: 12px;
+     padding: 20px;
+     margin-bottom: 20px;
+     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+   }
+   footer {
+     text-align: center;
+     padding: 15px;
+     background: #5f6f52;
+     color: white;
+   }
+</style>
+</head>
+<body>
+<header>
+<h1>VELICHOR ENTERTAINMENT</h1>
+<p>K-POP Entertainment Company</p>
+</header>
+<nav>
+<a href="#">Home</a>
+<a href="#">Artists</a>
+<a href="#">News</a>
+<a href="#">Audition</a>
+</nav>
+<section>
+<div class="card">
+<h2>NEWS</h2>
+<p>Survival show coming soon.</p>
+</div>
+<div class="card">
+<h2>GLOBAL AUDITION</h2>
+<p>Audition opening soon. Stay tuned.</p>
+</div>
+</section>
+<footer>
+ © 2026 Velichor Entertainment
+</footer>
+</body>
+</html>
